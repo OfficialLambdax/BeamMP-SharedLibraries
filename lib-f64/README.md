@@ -21,7 +21,7 @@ local function testF64()
     -- ---------------------------------------------
     -- Example of a to big number
 
-    local big_numger = 10737418240
+    local big_number = 10737418240
     if tostring(big_number) ~= "10737418240" then
         Log.warn('Number is to large')
     end

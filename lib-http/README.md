@@ -42,7 +42,7 @@ end
 -- The BeamMP Server runs this function for us once the script has fully loaded.
 -- Its preferable to run any initialization here
 function onInit()
-    Http.init() -- F64 requires init
+    Http.init() -- Http requires init
     if not Http.isOk() then
         Log.error("Http is not available. Test cannot be executed")
 
